@@ -1,65 +1,65 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-03
-total,All sources,,12714,652,194,35 sources
-source,Grants.gov,Federal,1302,70,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,8615,242,124,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,8,0,0,Funding and prize notices published by agencies
-source,California Grants Portal,State (CA),157,67,0,California state grants and loans
-source,Illinois GATA,State (IL),125,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),884,44,6,"Massachusetts state and local bids, plus some grants"
-source,Indiana state bids,State (IN),50,7,0,Indiana state agency bids and RFPs (IDOA)
-source,Illinois BidBuy,State (IL),124,1,1,Illinois state agency and university bids
-source,Pennsylvania eMarketplace,State (PA),194,15,0,"Pennsylvania state agency, university and authority solicitations"
-source,Virginia eVA,State (VA),506,37,43,Virginia state and local solicitations
-source,NYC City Record,City (New York),202,20,12,New York City solicitations
+run,Last refresh,,,,,2026-12-04
+total,All sources,,12995,665,206,35 sources
+source,Grants.gov,Federal,1306,71,0,"All federal grants and cooperative agreements, including forecasts"
+source,SAM.gov,Federal,8942,254,135,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,7,0,0,Funding and prize notices published by agencies
+source,California Grants Portal,State (CA),156,67,0,California state grants and loans
+source,Illinois GATA,State (IL),127,32,0,Illinois state funding opportunities
+source,Massachusetts COMMBUYS,State (MA),841,48,6,"Massachusetts state and local bids, plus some grants"
+source,Indiana state bids,State (IN),51,8,0,Indiana state agency bids and RFPs (IDOA)
+source,Illinois BidBuy,State (IL),135,1,1,Illinois state agency and university bids
+source,Pennsylvania eMarketplace,State (PA),190,13,0,"Pennsylvania state agency, university and authority solicitations"
+source,Virginia eVA,State (VA),497,36,44,Virginia state and local solicitations
+source,NYC City Record,City (New York),198,20,11,New York City solicitations
 source,Chicago eProcurement,City (Chicago),6,0,0,City of Chicago bids
 source,MWRD (Chicago),Water agency,8,8,0,Metropolitan Water Reclamation District bids
-source,Great Lakes Water Authority,Water agency,7,6,1,Detroit-area regional water authority bids
-source,OpenGov portals,"Water agency, cities",16,6,4,Bids from NEORSD (Cleveland area sewer district) and the cities of Cleveland and Syracuse
-source,MMSD (Milwaukee),Water agency,14,13,1,"Milwaukee Metropolitan Sewerage District bids, RFPs and RFIs"
-source,Madison MSD,Water agency,5,4,1,Madison Metropolitan Sewerage District bids and RFPs
+source,Great Lakes Water Authority,Water agency,9,8,1,Detroit-area regional water authority bids
+source,OpenGov portals,"Water agency, cities",14,6,4,Bids from NEORSD (Cleveland area sewer district) and the cities of Cleveland and Syracuse
+source,MMSD (Milwaukee),Water agency,13,12,1,"Milwaukee Metropolitan Sewerage District bids, RFPs and RFIs"
+source,Madison MSD,Water agency,4,3,1,Madison Metropolitan Sewerage District bids and RFPs
 source,Buffalo Sewer Authority,Water agency,0,0,0,Buffalo Sewer Authority bids and RFPs
-source,City of Cleveland,City (Cleveland),37,8,1,"City bids and RFPs, including the Division of Water"
+source,City of Cleveland,City (Cleveland),37,6,2,"City bids and RFPs, including the Division of Water"
 source,Met Council (Minneapolis),Water agency,13,4,0,"Metropolitan Council bids, RFPs and RFIs, including regional wastewater"
-source,SBIR.gov topics,Federal,386,35,0,"Failed today; showing yesterday's listings. Open and upcoming SBIR/STTR research topics from every agency, including Defense"
+source,SBIR.gov topics,Federal,386,35,0,"Open and upcoming SBIR/STTR research topics from every agency, including Defense"
 source,NSF SBIR/STTR,Federal,0,0,0,NSF small-business research deadlines in the next 30 days
-source,MassCEC,State (MA),19,19,0,"Massachusetts Clean Energy Center open grants, investments and programs"
+source,MassCEC,State (MA),21,21,0,"Massachusetts Clean Energy Center open grants, investments and programs"
 source,NYSERDA,State (NY),4,0,0,New York energy research authority's current innovation calls (PONs and RFIs)
-source,DOE American-Made prizes,Federal,6,0,0,"Failed today; showing yesterday's listings. Department of Energy prize competitions open for entries, listed on HeroX"
-source,Federal prize challenges,Federal,13,2,0,Active federal challenges and prize competitions listed on USA.gov (Challenge.gov's successor)
+source,DOE American-Made prizes,Federal,6,0,0,"Failed 2 days in a row; showing the last listings it gave. Department of Energy prize competitions open for entries, listed on HeroX"
+source,Federal prize challenges,Federal,13,2,0,Failed today; showing yesterday's listings. Active federal challenges and prize competitions listed on USA.gov (Challenge.gov's successor)
 source,DOE Water Power Office,Federal,2,2,0,Open funding and technical support from DOE's Water Power Technologies Office
-source,Water Research Foundation,Research,0,0,0,"Failed 28 days in a row; showing the last listings it gave. Open WRF research RFPs (teams of consultants, universities, utilities and companies)"
+source,Water Research Foundation,Research,0,0,0,"Failed 29 days in a row; showing the last listings it gave. Open WRF research RFPs (teams of consultants, universities, utilities and companies)"
 source,H2Ohio,State (OH),3,3,0,Ohio water quality grant programs that are open or rolling
 source,Ohio Third Frontier TVSF,State (OH),0,0,0,"Technology Validation and Start-up Fund round, while proposals are open"
 source,Great Lakes Commission,Regional,0,0,0,"Commission RFPs posted as news, while their deadlines are ahead"
-source,Wisconsin DNR water grants,State (WI),3,3,0,"DNR water grant programs (stormwater, PFAS, lakes, dams) while a deadline is ahead; for towns and nonprofits, so startups join as partners"
+source,Wisconsin DNR water grants,State (WI),1,1,0,"DNR water grant programs (stormwater, PFAS, lakes, dams) while a deadline is ahead; for towns and nonprofits, so startups join as partners"
 source,Great Lakes Restoration Initiative,Federal,2,2,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
 source,"Army xTech, Bureau of Reclamation",Prizes,1,0,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,282,,
-kind,Grant,,,201,,
-kind,Construction/maintenance,,,156,,
+kind,Contract,,,294,,
+kind,Grant,,,203,,
+kind,Construction/maintenance,,,155,,
 kind,Other,,,9,,
 kind,Prize,,,2,,
 kind,Loan,,,1,,
 kind,Equity,,,1,,
-funding_type,Grant,,,168,,
-funding_type,Construction,,,156,,
-funding_type,RFP,,,152,,
-funding_type,Contract,,,102,,
-funding_type,Partnership,,,74,,
-stage,Open,,,472,,
-stage,Info request,,,126,,
+funding_type,Grant,,,172,,
+funding_type,Construction,,,155,,
+funding_type,RFP,,,153,,
+funding_type,Contract,,,113,,
+funding_type,Partnership,,,72,,
+stage,Open,,,484,,
+stage,Info request,,,127,,
 stage,Coming soon,,,54,,
-who,Any company,,,377,,
-who,Check listing,,,106,,
-who,Partner needed,,,74,,
+who,Any company,,,384,,
+who,Check listing,,,109,,
+who,Partner needed,,,72,,
+who,Small businesses only,,,51,,
 who,Companies eligible,,,49,,
-who,Small businesses only,,,46,,
 set_aside,Construction bids,,,,102,
-set_aside,Certification-only set-asides,,,,61,
-set_aside,"Off-topic bids (supplies, grounds, building services)",,,,31,
-new,New matches today,,,26,,
+set_aside,Certification-only set-asides,,,,71,
+set_aside,"Off-topic bids (supplies, grounds, building services)",,,,33,
+new,New matches today,,,47,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
