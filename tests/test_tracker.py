@@ -404,11 +404,11 @@ class AmericanMadeTest(unittest.TestCase):
 
 class UsaGovChallengesTest(unittest.TestCase):
     def test_reads_key_information_and_skips_student_and_ended_challenges(self):
-        ended = _read("sample_usagov_challenge.html").replace("9/30/2027", "9/30/2025")
+        ended = _read("sample_usagov_challenge.html").replace("September 30, 2027", "September 30, 2025")
         rows = challenges.collect(datetime.date(2026, 10, 22), page=_read("sample_usagov_challenges.html"),
-                                  details={"/challenges/halt-the-hitchhiker-invasive-species":
+                                  details={"/challenges/halt-the-hitchhiker-invasive-species/":
                                            _read("sample_usagov_challenge.html"),
-                                           "/challenges/old-challenge": ended})
+                                           "/challenges/old-challenge/": ended})
         self.assertEqual([r["source_id"] for r in rows], ["halt-the-hitchhiker-invasive-species"])
         row = rows[0]
         self.assertEqual(row["funder"], "Bureau of Reclamation")

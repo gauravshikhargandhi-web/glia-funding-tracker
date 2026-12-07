@@ -52,7 +52,7 @@ ABOUT = {
     "nsf-sbir": ("NSF SBIR/STTR", "Federal", "NSF small-business research deadlines in the next 30 days"),
     "masscec": ("MassCEC", "State (MA)", "Massachusetts Clean Energy Center open grants, investments and programs"),
     "nyserda": ("NYSERDA", "State (NY)", "New York energy research authority's current innovation calls (PONs and RFIs)"),
-    "usa.gov-challenges": ("Federal prize challenges", "Federal", "Active federal challenges and prize competitions listed on USA.gov (Challenge.gov's successor)"),
+    "usa.gov-challenges": ("Federal prize challenges", "Federal", "Active federal challenges and prize competitions listed by GSA (Challenge.gov's successor)"),
     "doe-water": ("DOE Water Power Office", "Federal", "Open funding and technical support from DOE's Water Power Technologies Office"),
     "waterrf": ("Water Research Foundation", "Research", "Open WRF research RFPs (teams of consultants, universities, utilities and companies)"),
     "h2ohio": ("H2Ohio", "State (OH)", "Ohio water quality grant programs that are open or rolling"),
