@@ -404,11 +404,11 @@ class AmericanMadeTest(unittest.TestCase):
 
 class UsaGovChallengesTest(unittest.TestCase):
     def test_reads_key_information_and_skips_student_and_ended_challenges(self):
-        ended = _read("sample_usagov_challenge.html").replace("9/30/2027", "9/30/2025")
+        ended = _read("sample_usagov_challenge.html").replace("September 30, 2027", "September 30, 2025")
         rows = challenges.collect(datetime.date(2026, 10, 22), page=_read("sample_usagov_challenges.html"),
-                                  details={"/challenges/halt-the-hitchhiker-invasive-species":
+                                  details={"/challenges/halt-the-hitchhiker-invasive-species/":
                                            _read("sample_usagov_challenge.html"),
-                                           "/challenges/old-challenge": ended})
+                                           "/challenges/old-challenge/": ended})
         self.assertEqual([r["source_id"] for r in rows], ["halt-the-hitchhiker-invasive-species"])
         row = rows[0]
         self.assertEqual(row["funder"], "Bureau of Reclamation")
@@ -476,6 +476,12 @@ class WaterRfTest(unittest.TestCase):
         self.assertEqual((row["close_date"], row["award_ceiling"], row["topics"]), ("2026-11-03", "250000", "Sponsored Programs"))
         self.assertEqual(row["link"], "https://portal.waterrf.org/outbound-grant-details/3337")
         self.assertIn("managed aquifer recharge", row["summary"])
+
+    def test_no_open_rfps_is_not_a_failure(self):
+        page = '<div id="tab1-body"><span class="nodata-title"> No Data Available </span></div> Available Grants (0 Results)'
+        self.assertEqual(waterrf.collect(TODAY, page=page), [])
+        with self.assertRaises(ValueError):
+            waterrf.collect(TODAY, page="<html>new design</html>")
 
 
 class H2OhioTest(unittest.TestCase):

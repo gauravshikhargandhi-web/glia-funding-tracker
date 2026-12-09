@@ -1,8 +1,9 @@
-"""Collector for federal prize challenges listed on USA.gov.
+"""Collector for federal prize challenges (Challenge.gov's successor).
 
-Challenge.gov's listings moved to USA.gov's "Browse active challenges" page:
-a set of cards, each linking to a page with a description and a "Key
-information" table (sponsoring agency, start and end dates, prizes).
+Challenge.gov's listings moved to USA.gov and then, in late 2026, to the GSA
+Technology Transformation Services site: a "Browse active challenges" page of
+cards, each linking to a page with a description and a "Key information"
+table (sponsoring agency, start and end dates, prizes).
 """
 
 import datetime
@@ -11,14 +12,14 @@ import re
 
 from tracker.text import clean, fetch
 
-BASE = "https://www.usa.gov"
-PAGE_URL = BASE + "/find-active-challenge"
+BASE = "https://tts.gsa.gov"
+PAGE_URL = BASE + "/challenges/find-active-challenge/"
 
-_CARD = re.compile(r'(?s)<a href="(/challenges/[^"]+)" class="usa-card__container.*?<h2[^>]*>(.*?)</h2>.*?<p>(.*?)</p>')
+_CARD = re.compile(r'(?s)<h2 class="usa-card__heading"><a href="(/challenges/[^"]+)">(.*?)</a></h2>.*?<p>(.*?)</p>')
 # Competitions for students and college teams, not companies.
 SKIP_TITLE_WORDS = re.compile(r"\b(student|collegiate)", re.IGNORECASE)
-_ROW = re.compile(r"(?s)<tr><th>(.*?)</th><td>(.*?)</td></tr>")
-_DATE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
+_ROW = re.compile(r"(?s)<tr><th[^>]*>([^<]*)</th><td>(.*?)</td></tr>")
+_DATE = re.compile(r"\b([A-Z][a-z]+) (\d{1,2}), (\d{4})\b")
 
 
 def _text(fragment):
@@ -29,15 +30,15 @@ def parse_list(page):
     """(path, title, teaser) for each active challenge."""
     cards = [(path, _text(title), _text(teaser)) for path, title, teaser in _CARD.findall(page)]
     if not cards:
-        raise ValueError("USA.gov challenges page layout changed: no challenge cards found")
+        raise ValueError("Federal challenges page layout changed: no challenge cards found")
     return cards
 
 
 def parse_detail(page):
     """The key-information table as {label: text}, the description, and the
     link to the agency's own competition page."""
-    body = re.search(r'(?s)<div class="usa-prose body-copy">(.*?)</div>', page)
-    body = body.group(1) if body else ""
+    body = re.search(r'(?s)<div class="usa-layout-docs__main[^"]*">(.*?)</main>', page)
+    body = re.sub(r"(?s)<h2.*?</h2>|<p class=\"usa-intro.*?</p>|<p><em>.*?</em></p>", " ", body.group(1)) if body else ""
     info = {_text(label).lower(): _text(value) for label, value in _ROW.findall(body)}
     description = _text(re.sub(r"(?s)<table.*?</table>", " ", body))
     button = re.search(r'<a class="usa-button[^"]*" href="([^"]+)"', body)
@@ -45,11 +46,14 @@ def parse_detail(page):
 
 
 def _date(text):
+    """'September 30, 2027, 11:59 PM ET' -> '2027-09-30'."""
     found = _DATE.search(text or "")
     if not found:
         return ""
-    month, day, year = (int(n) for n in found.groups())
-    return datetime.date(year, month, day).isoformat()
+    try:
+        return datetime.datetime.strptime(" ".join(found.groups()), "%B %d %Y").date().isoformat()
+    except ValueError:
+        return ""
 
 
 def _prize(text):
@@ -60,7 +64,7 @@ def _prize(text):
 def normalize(path, title, teaser, info, description, agency_link):
     return {
         "source": "usa.gov-challenges",
-        "source_id": path.rsplit("/", 1)[-1],
+        "source_id": path.rstrip("/").rsplit("/", 1)[-1],
         "title": title,
         "funder": info.get("sponsoring agency", ""),
         "funder_code": "",
