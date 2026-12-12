@@ -1,26 +1,26 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-11
-total,All sources,,15308,643,204,34 sources
-source,Grants.gov,Federal,1283,62,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,11198,241,132,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,10,1,0,Funding and prize notices published by agencies
+run,Last refresh,,,,,2026-12-12
+total,All sources,,14520,640,198,34 sources
+source,Grants.gov,Federal,1285,61,0,"All federal grants and cooperative agreements, including forecasts"
+source,SAM.gov,Federal,10418,235,126,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,14,1,0,Funding and prize notices published by agencies
 source,California Grants Portal,State (CA),158,67,0,California state grants and loans
-source,Illinois GATA,State (IL),126,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),831,43,5,"Massachusetts state and local bids, plus some grants"
-source,Indiana state bids,State (IN),41,8,0,Indiana state agency bids and RFPs (IDOA)
-source,Illinois BidBuy,State (IL),148,1,1,Illinois state agency and university bids
-source,Pennsylvania eMarketplace,State (PA),193,13,0,"Pennsylvania state agency, university and authority solicitations"
-source,Virginia eVA,State (VA),583,42,47,Virginia state and local solicitations
-source,NYC City Record,City (New York),203,18,11,New York City solicitations
+source,Illinois GATA,State (IL),124,32,0,Illinois state funding opportunities
+source,Massachusetts COMMBUYS,State (MA),819,40,5,"Massachusetts state and local bids, plus some grants"
+source,Indiana state bids,State (IN),40,8,0,Indiana state agency bids and RFPs (IDOA)
+source,Illinois BidBuy,State (IL),148,3,1,Illinois state agency and university bids
+source,Pennsylvania eMarketplace,State (PA),196,13,0,"Pennsylvania state agency, university and authority solicitations"
+source,Virginia eVA,State (VA),583,44,47,Virginia state and local solicitations
+source,NYC City Record,City (New York),200,18,11,New York City solicitations
 source,Chicago eProcurement,City (Chicago),4,0,0,City of Chicago bids
 source,MWRD (Chicago),Water agency,7,7,0,Metropolitan Water Reclamation District bids
 source,Great Lakes Water Authority,Water agency,9,8,1,Detroit-area regional water authority bids
-source,OpenGov portals,"Water agency, cities",14,7,4,Bids from NEORSD (Cleveland area sewer district) and the cities of Cleveland and Syracuse
+source,OpenGov portals,"Water agency, cities",15,8,4,Bids from NEORSD (Cleveland area sewer district) and the cities of Cleveland and Syracuse
 source,MMSD (Milwaukee),Water agency,13,12,1,"Milwaukee Metropolitan Sewerage District bids, RFPs and RFIs"
-source,Madison MSD,Water agency,4,3,1,Madison Metropolitan Sewerage District bids and RFPs
+source,Madison MSD,Water agency,5,4,1,Madison Metropolitan Sewerage District bids and RFPs
 source,Buffalo Sewer Authority,Water agency,0,0,0,Buffalo Sewer Authority bids and RFPs
-source,City of Cleveland,City (Cleveland),13,3,1,"City bids and RFPs, including the Division of Water"
-source,Met Council (Minneapolis),Water agency,15,5,0,"Metropolitan Council bids, RFPs and RFIs, including regional wastewater"
+source,City of Cleveland,City (Cleveland),11,4,1,"City bids and RFPs, including the Division of Water"
+source,Met Council (Minneapolis),Water agency,16,5,0,"Metropolitan Council bids, RFPs and RFIs, including regional wastewater"
 source,SBIR.gov topics,Federal,405,36,0,"Open and upcoming SBIR/STTR research topics from every agency, including Defense"
 source,NSF SBIR/STTR,Federal,0,0,0,NSF small-business research deadlines in the next 30 days
 source,MassCEC,State (MA),21,21,0,"Massachusetts Clean Energy Center open grants, investments and programs"
@@ -35,31 +35,31 @@ source,Wisconsin DNR water grants,State (WI),1,1,0,"DNR water grant programs (st
 source,Great Lakes Restoration Initiative,Federal,2,2,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
 source,"Army xTech, Bureau of Reclamation",Prizes,2,1,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,282,,
-kind,Grant,,,192,,
-kind,Construction/maintenance,,,154,,
+kind,Contract,,,276,,
+kind,Grant,,,191,,
+kind,Construction/maintenance,,,158,,
 kind,Other,,,9,,
 kind,Prize,,,3,,
 kind,Loan,,,1,,
 kind,Funding notice,,,1,,
 kind,Equity,,,1,,
-funding_type,Grant,,,165,,
-funding_type,RFP,,,157,,
-funding_type,Construction,,,154,,
-funding_type,Contract,,,96,,
+funding_type,Grant,,,164,,
+funding_type,Construction,,,158,,
+funding_type,RFP,,,156,,
+funding_type,Contract,,,91,,
 funding_type,Partnership,,,71,,
-stage,Open,,,467,,
-stage,Info request,,,131,,
+stage,Open,,,465,,
+stage,Info request,,,130,,
 stage,Coming soon,,,45,,
-who,Any company,,,373,,
-who,Check listing,,,102,,
+who,Any company,,,379,,
+who,Check listing,,,101,,
 who,Partner needed,,,71,,
-who,Companies eligible,,,51,,
-who,Small businesses only,,,46,,
-set_aside,Construction bids,,,,101,
-set_aside,Certification-only set-asides,,,,73,
+who,Companies eligible,,,50,,
+who,Small businesses only,,,39,,
+set_aside,Construction bids,,,,99,
+set_aside,Certification-only set-asides,,,,69,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,30,
-new,New matches today,,,39,,
+new,New matches today,,,29,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
@@ -75,4 +75,4 @@ calendar_check,DOE American-Made prizes,,,,,Add this round's dates
 calendar_check,Nicor Gas Illinois Innovator Award,,,,,Round closed; add next round's dates
 calendar_check,InnovateMass,,,,,Round closed; add next round's dates
 calendar_check,Climatetech Testing & Demonstration Assets,,,,,Round closed; add next round's dates
-leads,New leads today,,,1,,48 leads in the last year
+leads,New leads today,,,0,,48 leads in the last year
