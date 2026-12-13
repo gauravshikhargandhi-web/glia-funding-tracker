@@ -1,12 +1,12 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-12
-total,All sources,,14520,640,198,34 sources
-source,Grants.gov,Federal,1285,61,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,10418,235,126,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,14,1,0,Funding and prize notices published by agencies
-source,California Grants Portal,State (CA),158,67,0,California state grants and loans
+run,Last refresh,,,,,2026-12-13
+total,All sources,,14502,641,198,34 sources
+source,Grants.gov,Federal,1299,64,0,"All federal grants and cooperative agreements, including forecasts"
+source,SAM.gov,Federal,10387,233,126,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,13,1,0,Funding and prize notices published by agencies
+source,California Grants Portal,State (CA),159,67,0,California state grants and loans
 source,Illinois GATA,State (IL),124,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),819,40,5,"Massachusetts state and local bids, plus some grants"
+source,Massachusetts COMMBUYS,State (MA),818,40,5,"Massachusetts state and local bids, plus some grants"
 source,Indiana state bids,State (IN),40,8,0,Indiana state agency bids and RFPs (IDOA)
 source,Illinois BidBuy,State (IL),148,3,1,Illinois state agency and university bids
 source,Pennsylvania eMarketplace,State (PA),196,13,0,"Pennsylvania state agency, university and authority solicitations"
@@ -35,31 +35,31 @@ source,Wisconsin DNR water grants,State (WI),1,1,0,"DNR water grant programs (st
 source,Great Lakes Restoration Initiative,Federal,2,2,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
 source,"Army xTech, Bureau of Reclamation",Prizes,2,1,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,276,,
-kind,Grant,,,191,,
+kind,Contract,,,274,,
+kind,Grant,,,194,,
 kind,Construction/maintenance,,,158,,
 kind,Other,,,9,,
 kind,Prize,,,3,,
 kind,Loan,,,1,,
 kind,Funding notice,,,1,,
 kind,Equity,,,1,,
-funding_type,Grant,,,164,,
+funding_type,Grant,,,167,,
 funding_type,Construction,,,158,,
-funding_type,RFP,,,156,,
+funding_type,RFP,,,154,,
 funding_type,Contract,,,91,,
 funding_type,Partnership,,,71,,
-stage,Open,,,465,,
-stage,Info request,,,130,,
+stage,Open,,,468,,
+stage,Info request,,,128,,
 stage,Coming soon,,,45,,
-who,Any company,,,379,,
-who,Check listing,,,101,,
+who,Any company,,,377,,
+who,Check listing,,,104,,
 who,Partner needed,,,71,,
 who,Companies eligible,,,50,,
 who,Small businesses only,,,39,,
 set_aside,Construction bids,,,,99,
 set_aside,Certification-only set-asides,,,,69,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,30,
-new,New matches today,,,29,,
+new,New matches today,,,3,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
