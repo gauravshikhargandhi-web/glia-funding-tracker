@@ -1,13 +1,13 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-13
-total,All sources,,14502,641,198,34 sources
+run,Last refresh,,,,,2026-12-14
+total,All sources,,14486,641,198,34 sources
 source,Grants.gov,Federal,1299,64,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,10387,233,126,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,13,1,0,Funding and prize notices published by agencies
+source,SAM.gov,Federal,10374,233,126,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,12,1,0,Funding and prize notices published by agencies
 source,California Grants Portal,State (CA),159,67,0,California state grants and loans
 source,Illinois GATA,State (IL),124,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),818,40,5,"Massachusetts state and local bids, plus some grants"
-source,Indiana state bids,State (IN),40,8,0,Indiana state agency bids and RFPs (IDOA)
+source,Massachusetts COMMBUYS,State (MA),817,40,5,"Massachusetts state and local bids, plus some grants"
+source,Indiana state bids,State (IN),39,8,0,Indiana state agency bids and RFPs (IDOA)
 source,Illinois BidBuy,State (IL),148,3,1,Illinois state agency and university bids
 source,Pennsylvania eMarketplace,State (PA),196,13,0,"Pennsylvania state agency, university and authority solicitations"
 source,Virginia eVA,State (VA),583,44,47,Virginia state and local solicitations
@@ -45,21 +45,21 @@ kind,Funding notice,,,1,,
 kind,Equity,,,1,,
 funding_type,Grant,,,167,,
 funding_type,Construction,,,158,,
-funding_type,RFP,,,154,,
-funding_type,Contract,,,91,,
+funding_type,RFP,,,153,,
+funding_type,Contract,,,92,,
 funding_type,Partnership,,,71,,
 stage,Open,,,468,,
-stage,Info request,,,128,,
-stage,Coming soon,,,45,,
-who,Any company,,,377,,
+stage,Info request,,,127,,
+stage,Coming soon,,,46,,
+who,Any company,,,376,,
 who,Check listing,,,104,,
 who,Partner needed,,,71,,
 who,Companies eligible,,,50,,
-who,Small businesses only,,,39,,
+who,Small businesses only,,,40,,
 set_aside,Construction bids,,,,99,
 set_aside,Certification-only set-asides,,,,69,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,30,
-new,New matches today,,,3,,
+new,New matches today,,,1,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
