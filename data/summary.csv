@@ -1,16 +1,16 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-24
-total,All sources,,14313,649,198,34 sources
+run,Last refresh,,,,,2026-12-25
+total,All sources,,13987,647,194,34 sources
 source,Grants.gov,Federal,1307,67,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,10262,249,133,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,15,1,0,Funding and prize notices published by agencies
-source,California Grants Portal,State (CA),160,66,0,California state grants and loans
-source,Illinois GATA,State (IL),128,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),798,51,6,"Massachusetts state and local bids, plus some grants"
+source,SAM.gov,Federal,9939,246,131,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,14,1,0,Funding and prize notices published by agencies
+source,California Grants Portal,State (CA),161,67,0,California state grants and loans
+source,Illinois GATA,State (IL),127,32,0,Illinois state funding opportunities
+source,Massachusetts COMMBUYS,State (MA),796,51,6,"Massachusetts state and local bids, plus some grants"
 source,Indiana state bids,State (IN),43,4,1,Indiana state agency bids and RFPs (IDOA)
 source,Illinois BidBuy,State (IL),174,4,1,Illinois state agency and university bids
 source,Pennsylvania eMarketplace,State (PA),186,14,0,"Pennsylvania state agency, university and authority solicitations"
-source,Virginia eVA,State (VA),527,34,42,Virginia state and local solicitations
+source,Virginia eVA,State (VA),527,34,40,Failed today; showing yesterday's listings. Virginia state and local solicitations
 source,NYC City Record,City (New York),204,13,11,New York City solicitations
 source,Chicago eProcurement,City (Chicago),5,0,0,City of Chicago bids
 source,MWRD (Chicago),Water agency,7,7,0,Metropolitan Water Reclamation District bids
@@ -33,10 +33,10 @@ source,Ohio Third Frontier TVSF,State (OH),0,0,0,"Technology Validation and Star
 source,Great Lakes Commission,Regional,0,0,0,"Commission RFPs posted as news, while their deadlines are ahead"
 source,Wisconsin DNR water grants,State (WI),3,3,0,"DNR water grant programs (stormwater, PFAS, lakes, dams) while a deadline is ahead; for towns and nonprofits, so startups join as partners"
 source,Great Lakes Restoration Initiative,Federal,1,1,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
-source,"Army xTech, Bureau of Reclamation",Prizes,2,1,0,Failed today; showing yesterday's listings. Open prize competitions
+source,"Army xTech, Bureau of Reclamation",Prizes,2,1,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,291,,
-kind,Grant,,,200,,
+kind,Contract,,,288,,
+kind,Grant,,,201,,
 kind,Construction/maintenance,,,144,,
 kind,Other,,,8,,
 kind,Prize,,,3,,
@@ -46,20 +46,20 @@ kind,Equity,,,1,,
 funding_type,Grant,,,169,,
 funding_type,RFP,,,152,,
 funding_type,Construction,,,144,,
-funding_type,Contract,,,109,,
-funding_type,Partnership,,,75,,
+funding_type,Contract,,,106,,
+funding_type,Partnership,,,76,,
 stage,Open,,,473,,
 stage,Info request,,,124,,
-stage,Coming soon,,,52,,
-who,Any company,,,381,,
+stage,Coming soon,,,50,,
+who,Any company,,,378,,
 who,Check listing,,,103,,
-who,Partner needed,,,75,,
+who,Partner needed,,,76,,
 who,Companies eligible,,,51,,
 who,Small businesses only,,,39,,
-set_aside,Construction bids,,,,93,
-set_aside,Certification-only set-asides,,,,71,
+set_aside,Construction bids,,,,91,
+set_aside,Certification-only set-asides,,,,69,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,34,
-new,New matches today,,,23,,
+new,New matches today,,,3,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
