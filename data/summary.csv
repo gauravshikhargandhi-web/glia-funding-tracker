@@ -1,16 +1,16 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-25
-total,All sources,,13987,647,194,34 sources
+run,Last refresh,,,,,2026-12-26
+total,All sources,,13948,646,196,34 sources
 source,Grants.gov,Federal,1307,67,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,9939,246,131,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
-source,Federal Register,Federal,14,1,0,Funding and prize notices published by agencies
+source,SAM.gov,Federal,9902,245,131,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+source,Federal Register,Federal,13,1,0,Funding and prize notices published by agencies
 source,California Grants Portal,State (CA),161,67,0,California state grants and loans
 source,Illinois GATA,State (IL),127,32,0,Illinois state funding opportunities
 source,Massachusetts COMMBUYS,State (MA),796,51,6,"Massachusetts state and local bids, plus some grants"
 source,Indiana state bids,State (IN),43,4,1,Indiana state agency bids and RFPs (IDOA)
 source,Illinois BidBuy,State (IL),174,4,1,Illinois state agency and university bids
-source,Pennsylvania eMarketplace,State (PA),186,14,0,"Pennsylvania state agency, university and authority solicitations"
-source,Virginia eVA,State (VA),527,34,40,Failed today; showing yesterday's listings. Virginia state and local solicitations
+source,Pennsylvania eMarketplace,State (PA),186,14,0,"Failed today; showing yesterday's listings. Pennsylvania state agency, university and authority solicitations"
+source,Virginia eVA,State (VA),528,34,42,Virginia state and local solicitations
 source,NYC City Record,City (New York),204,13,11,New York City solicitations
 source,Chicago eProcurement,City (Chicago),5,0,0,City of Chicago bids
 source,MWRD (Chicago),Water agency,7,7,0,Metropolitan Water Reclamation District bids
@@ -19,7 +19,7 @@ source,OpenGov portals,"Water agency, cities",13,7,2,Bids from NEORSD (Cleveland
 source,MMSD (Milwaukee),Water agency,10,9,1,"Milwaukee Metropolitan Sewerage District bids, RFPs and RFIs"
 source,Madison MSD,Water agency,1,1,0,Madison Metropolitan Sewerage District bids and RFPs
 source,Buffalo Sewer Authority,Water agency,1,1,0,Buffalo Sewer Authority bids and RFPs
-source,City of Cleveland,City (Cleveland),13,3,0,"City bids and RFPs, including the Division of Water"
+source,City of Cleveland,City (Cleveland),11,3,0,"City bids and RFPs, including the Division of Water"
 source,Met Council (Minneapolis),Water agency,11,4,0,"Metropolitan Council bids, RFPs and RFIs, including regional wastewater"
 source,SBIR.gov topics,Federal,383,37,0,"Open and upcoming SBIR/STTR research topics from every agency, including Defense"
 source,NSF SBIR/STTR,Federal,0,0,0,NSF small-business research deadlines in the next 30 days
@@ -35,7 +35,7 @@ source,Wisconsin DNR water grants,State (WI),3,3,0,"DNR water grant programs (st
 source,Great Lakes Restoration Initiative,Federal,1,1,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
 source,"Army xTech, Bureau of Reclamation",Prizes,2,1,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,288,,
+kind,Contract,,,287,,
 kind,Grant,,,201,,
 kind,Construction/maintenance,,,144,,
 kind,Other,,,8,,
@@ -44,22 +44,22 @@ kind,Loan,,,1,,
 kind,Funding notice,,,1,,
 kind,Equity,,,1,,
 funding_type,Grant,,,169,,
-funding_type,RFP,,,152,,
+funding_type,RFP,,,151,,
 funding_type,Construction,,,144,,
 funding_type,Contract,,,106,,
 funding_type,Partnership,,,76,,
 stage,Open,,,473,,
-stage,Info request,,,124,,
+stage,Info request,,,123,,
 stage,Coming soon,,,50,,
-who,Any company,,,378,,
+who,Any company,,,377,,
 who,Check listing,,,103,,
 who,Partner needed,,,76,,
 who,Companies eligible,,,51,,
 who,Small businesses only,,,39,,
-set_aside,Construction bids,,,,91,
+set_aside,Construction bids,,,,93,
 set_aside,Certification-only set-asides,,,,69,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,34,
-new,New matches today,,,3,,
+new,New matches today,,,0,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
