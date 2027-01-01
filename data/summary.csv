@@ -1,17 +1,17 @@
 section,name,level,open,matches,set_aside,detail
-run,Last refresh,,,,,2026-12-31
-total,All sources,,12827,635,185,34 sources
-source,Grants.gov,Federal,1308,66,0,"All federal grants and cooperative agreements, including forecasts"
-source,SAM.gov,Federal,8801,233,120,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
+run,Last refresh,,,,,2027-01-01
+total,All sources,,12402,615,182,34 sources
+source,Grants.gov,Federal,1297,60,0,"All federal grants and cooperative agreements, including forecasts"
+source,SAM.gov,Federal,8403,219,117,"Federal contract opportunities in R&D, environmental, sensors, data, inspection, engineering and drones"
 source,Federal Register,Federal,12,1,0,Funding and prize notices published by agencies
-source,California Grants Portal,State (CA),159,66,0,California state grants and loans
-source,Illinois GATA,State (IL),128,32,0,Illinois state funding opportunities
-source,Massachusetts COMMBUYS,State (MA),810,52,6,"Massachusetts state and local bids, plus some grants"
+source,California Grants Portal,State (CA),160,66,0,California state grants and loans
+source,Illinois GATA,State (IL),123,32,0,Illinois state funding opportunities
+source,Massachusetts COMMBUYS,State (MA),803,52,6,"Massachusetts state and local bids, plus some grants"
 source,Indiana state bids,State (IN),43,4,1,Indiana state agency bids and RFPs (IDOA)
-source,Illinois BidBuy,State (IL),146,3,1,Illinois state agency and university bids
+source,Illinois BidBuy,State (IL),143,3,1,Illinois state agency and university bids
 source,Pennsylvania eMarketplace,State (PA),182,13,0,"Pennsylvania state agency, university and authority solicitations"
-source,Virginia eVA,State (VA),528,34,40,Failed 5 days in a row; showing the last listings it gave. Virginia state and local solicitations
-source,NYC City Record,City (New York),203,14,12,New York City solicitations
+source,Virginia eVA,State (VA),528,34,40,Failed 6 days in a row; showing the last listings it gave. Virginia state and local solicitations
+source,NYC City Record,City (New York),201,14,12,New York City solicitations
 source,Chicago eProcurement,City (Chicago),4,0,0,City of Chicago bids
 source,MWRD (Chicago),Water agency,7,7,0,Metropolitan Water Reclamation District bids
 source,Great Lakes Water Authority,Water agency,10,9,1,Detroit-area regional water authority bids
@@ -35,31 +35,31 @@ source,Wisconsin DNR water grants,State (WI),3,3,0,"DNR water grant programs (st
 source,Great Lakes Restoration Initiative,Federal,1,1,0,Open opportunities listed on the GLRI funding page (Grants.gov links skipped)
 source,"Army xTech, Bureau of Reclamation",Prizes,1,0,0,Open prize competitions
 source,Calendar (hand-kept),Programs,2,2,0,"Yearly accelerators, prizes and grants kept in the sheet's Calendar tab"
-kind,Contract,,,276,,
-kind,Grant,,,199,,
+kind,Contract,,,262,,
+kind,Grant,,,193,,
 kind,Construction/maintenance,,,147,,
 kind,Other,,,8,,
 kind,Prize,,,2,,
 kind,Loan,,,1,,
 kind,Funding notice,,,1,,
 kind,Equity,,,1,,
-funding_type,Grant,,,167,,
+funding_type,Grant,,,162,,
 funding_type,Construction,,,147,,
-funding_type,RFP,,,143,,
-funding_type,Contract,,,103,,
-funding_type,Partnership,,,75,,
-stage,Open,,,469,,
-stage,Info request,,,114,,
-stage,Coming soon,,,52,,
-who,Any company,,,371,,
-who,Check listing,,,102,,
-who,Partner needed,,,75,,
+funding_type,RFP,,,135,,
+funding_type,Contract,,,97,,
+funding_type,Partnership,,,74,,
+stage,Open,,,458,,
+stage,Info request,,,108,,
+stage,Coming soon,,,49,,
+who,Any company,,,354,,
+who,Check listing,,,100,,
+who,Partner needed,,,74,,
 who,Companies eligible,,,50,,
 who,Small businesses only,,,37,,
-set_aside,Construction bids,,,,93,
-set_aside,Certification-only set-asides,,,,61,
+set_aside,Construction bids,,,,91,
+set_aside,Certification-only set-asides,,,,60,
 set_aside,"Off-topic bids (supplies, grounds, building services)",,,,31,
-new,New matches today,,,11,,
+new,New matches today,,,6,,
 calendar_check,Imagine H2O 2027 cohort,,,,,Round closed; add next round's dates
 calendar_check,BREW 2.0,,,,,Round closed; add next round's dates
 calendar_check,NSF SBIR/STTR Phase I,,,,,Round closed; add next round's dates
